@@ -1,0 +1,11 @@
+{
+  "name": "record-video-skill",
+  "private": true,
+  "type": "module",
+  "description": "Dependencies of the record-video skill. Installed by scripts/setup.sh.",
+  "dependencies": {
+    "@xterm/xterm": "5.5.0",
+    "ffmpeg-static": "5.2.0",
+    "playwright": "1.65.2"
+  }
+}

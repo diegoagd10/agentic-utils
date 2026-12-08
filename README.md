@@ -24,6 +24,7 @@ Add reusable skills under `skills/<skill-name>/SKILL.md`. See [skills/README.md]
 | [To code](skills/to-code/SKILL.md) | Make the committed tests pass without changing them, run the project's quality gate, and run and ship the app on request. |
 | [Homelab deploy](skills/homelab-deploy/SKILL.md) | Deploy, expose or update a Docker app on the homelab servers svc-01 and svc-02. `~/.agents/skills/homelab-deploy` links here; verify changes with the project skill `.claude/skills/verify-homelab`. |
 | [To build](skills/to-build/SKILL.md) | Run tests, an independent test check (Sonnet), code, a code review (Fable) and a refactor on its own after the story is approved, using subagents, with saved evidence for every step, and hand back a flow diagram to review. |
+| [Record video](skills/record-video/SKILL.md) | Record terminal sessions, browser flows and desktop apps, alone or cut together, into one H.264 MP4 that plays on iPhones, and verify it with a contact sheet before handing it over. Link `~/.agents/skills/record-video` (Codex) and `~/.claude/skills/record-video` (Claude Code) here, then run `scripts/setup.sh` once. |
 
 ### Two flows
 

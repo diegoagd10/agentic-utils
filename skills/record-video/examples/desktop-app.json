@@ -1,0 +1,8 @@
+{
+  "name": "desktop-app",
+  "scenes": [
+    { "type": "desktop", "caption": "A GUI app on a virtual display", "steps": [
+      { "launch": "CHROMIUM_PATH --no-sandbox --no-first-run --user-data-dir=/tmp/rv-chromium --window-position=0,0 --window-size=1280,720 https://example.com", "pause": 4 }
+    ]}
+  ]
+}
