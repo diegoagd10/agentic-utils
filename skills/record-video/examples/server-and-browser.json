@@ -1,0 +1,20 @@
+{
+  "name": "server-and-browser",
+  "title": "Dev server and login",
+  "cwd": "/abs/path/to/project",
+  "sessions": { "server": { "title": "npm run dev" } },
+  "scenes": [
+    { "type": "terminal", "caption": "Start the dev server", "steps": [
+      { "session": "server", "run": "npm run dev", "waitFor": "ready|listening|started", "timeout": 120 }
+    ]},
+    { "type": "browser", "caption": "Log in", "steps": [
+      { "goto": "http://localhost:3000/login", "timeout": 90 },
+      { "fill": { "label": "Username" }, "text": "demo" },
+      { "fill": { "label": "Password" }, "text": "demo-password" },
+      { "click": { "role": "button", "name": "Log in" } },
+      { "waitFor": { "url": "/" } },
+      { "screenshot": "home.png", "pause": 2 }
+    ]},
+    { "type": "terminal", "caption": "Requests seen by the server", "sessions": ["server"], "steps": [{ "pause": 2 }] }
+  ]
+}

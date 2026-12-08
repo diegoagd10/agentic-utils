@@ -1,0 +1,15 @@
+{
+  "name": "terminal-commands",
+  "title": "Project checks",
+  "subtitle": "Status, tests and a summary",
+  "cwd": ".",
+  "scenes": [
+    { "type": "terminal", "caption": "Inspect the repository", "steps": [
+      { "run": "git status --short --branch", "pause": 1 },
+      { "run": "git log --oneline -5 --color=always", "pause": 1.5 }
+    ]},
+    { "type": "terminal", "caption": "Run the tests", "steps": [
+      { "run": "npm test", "pause": 2 }
+    ]}
+  ]
+}

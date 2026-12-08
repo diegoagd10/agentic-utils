@@ -1,0 +1,14 @@
+{
+  "name": "interactive-repl",
+  "scenes": [
+    { "type": "terminal", "caption": "An interactive Python session", "steps": [
+      { "run": "python3 -q", "waitFor": ">>> " },
+      { "type": "squares = [n * n for n in range(10)]\r", "waitFor": ">>> " },
+      { "type": "print(sum(squares))\r", "waitFor": "285" },
+      { "type": "while True: pass\r" },
+      { "keys": "\\r", "pause": 1 },
+      { "keys": "\\C-c", "waitFor": "KeyboardInterrupt" },
+      { "type": "exit()\r", "waitForPrompt": true, "pause": 1 }
+    ]}
+  ]
+}
